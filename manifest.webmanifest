@@ -1,0 +1,11 @@
+{
+  "name": "AI Trading Intelligence 001",
+  "short_name": "AI Trading 001",
+  "description": "Tableau de bord de trading en simulation",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c1422",
+  "theme_color": "#0c1422",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
